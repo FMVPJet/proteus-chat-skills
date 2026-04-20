@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill out the sections below.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: What happened?
+      placeholder: When I tried to talk to [character], Claude...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this?
+      placeholder: |
+        1. Say "I want to talk to..."
+        2. Character responds with...
+        3. Error occurs when...
+    validations:
+      required: true
+
+  - type: input
+    id: character
+    attributes:
+      label: Character Name
+      description: Which character were you trying to talk to?
+      placeholder: e.g., Hermione Granger, 孙悟空
+
+  - type: dropdown
+    id: quality
+    attributes:
+      label: Information Quality
+      description: What quality indicator did you see?
+      options:
+        - High (web search + training data)
+        - Medium (training data only / snippets / user-provided)
+        - Cached
+        - Not shown
+    validations:
+      required: true
